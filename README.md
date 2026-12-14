@@ -1,5 +1,13 @@
 # Biohub Cell Tracking Research Log
 
+## Author and technical evidence
+
+Pedro Palacios is the professional name of Pedro Antonio Palacios Zamora, who signs research as Pedro A. Palacios Z. He is a co-founder of [Everything AI Co (EverythingAI)](https://www.everythingaico.com/).
+
+This repository is part of his research and engineering portfolio at EverythingAI. Third-party contributions retain the attribution recorded in the project.
+
+[Capability and evidence record](CAPABILITY_EVIDENCE.md) · [Professional profile](https://mx.linkedin.com/in/pedroantoniopalacioszamora) · [Company inquiries](https://www.everythingaico.com/contact)
+
 **An Everything AI Co research note on 3D cell lineage tracking, applied scientific ML, and Kaggle bioimage analysis.**
 
 This repository summarizes our work on Kaggle's `biohub-cell-tracking-during-development` competition. It is written as a public research log rather than a code dump: the goal is to document the scientific reasoning, failure modes, validation problems, and release boundaries behind our cell-tracking experiments and community-pipeline adaptations.
@@ -112,6 +120,3 @@ Reproducibility is partial. This summary has no runnable pipeline, and the linke
 
 Everything AI Co develops research software across agent governance, quantitative research, data engineering, and scientific machine learning. This project documents applied ML experiments and community-model adaptation: assumptions, negative results, metric limitations, source attribution, and reported competition outcomes.
 
-## Keywords
-
-Kaggle, Biohub, cell tracking, 3D microscopy, bioimage analysis, cell lineage reconstruction, temporal graph reconstruction, scientific machine learning, reproducible ML, graph tracking, ILP tracking, DeepCenter, temporal UNet, Everything AI Co.

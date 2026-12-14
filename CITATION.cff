@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite this repository and the exact commit or release used; see CAPABILITY_EVIDENCE.md for contribution boundaries."
+title: "Biohub Cell Tracking: Research Log and Negative Results"
+type: software
+authors:
+  - family-names: "Palacios Zamora"
+    given-names: "Pedro Antonio"
+    affiliation: "Everything AI Co"
+  - name: "Everything AI Co"
+repository-code: "https://github.com/EVERYTHINGAICO/biohub-cell-tracking-research-log"
+url: "https://github.com/EVERYTHINGAICO/biohub-cell-tracking-research-log"
+abstract: "Experimental interpretation, failure analysis, sparse-label metric reasoning and transparent community-model attribution. This log and biohub-cell-tracking-closeout describe one project, not two independent studies. This repository contains no runnable final pipeline. Competition scores are historical reported outcomes, not an independently reproduced benchmark in this review."
